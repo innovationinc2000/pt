@@ -1355,3 +1355,27 @@ Designed to scale with independent hotels, large hotel groups, and multi-propert
 Founded in 2012, Cloudbeds is recognized as a top Hotel Management System, PMS, and Channel Manager — and Best Place to Work — by Hotel Tech Report for eight consecutive years.",https://pt.linkedin.com/jobs/view/advanced-support-specialist-guest-experience-at-cloudbeds-4504162433,2027-03-22,"US$ 30.000,00
  -
  US$ 90.000,00"
+Senior Software Engineer,Full-time,,,"Lisboa, Portugal",Software Development,2026-11-25,2027-03-22,"About Lucie Lucie is a personal AI. It connects your calendar, email, health data and daily routines, notices what matters and helps you act on it. Lucie is live on i Phone and Mac, with Android next. RHISE AI is the small team building it. We ship to real users every week, and engineers work directly with the founders and designers. About the role You'll own features from the first idea to production, on both sides: the Python backend and the React Native app. You'll decide how a feature is built, test it yourself, ship it and see how people use it. If you'd rather work through a queue of tickets, this isn't the right role. What you'll be doing.
+• Building features end to end, from the database and API to the screen in the app
+• Working on the AI itself: memory, retrieval, tool use, agent orchestration and evaluations
+• Connecting Lucie to calendars, email, Apple Health and wearables
+• Using AI coding tools such as Claude Code and Codex every day, while staying responsible for everything you ship
+• Checking the results through analytics, performance data and user feedback Our stack
+• Backend: Python, Fast API, Postgre SQL with pgvector, taskiq, AWS, Terraform
+• Apps: React Native (Expo) and Type Script, native Swift on Mac What you'll need
+• Commercial experience building backends in Python, or in Ruby if you want to move to Python
+• Experience shipping React Native apps
+• If you're much stronger on one side, that's fine, as long as you want to work on both
+• Products behind you that real people use
+• Daily use of AI coding tools, and a clear view of where they fail
+• Care with privacy and security: you'll be working with people's personal data
+• You're based in Europe and can work UTC hours. We can't hire in Russia or Belarus Nice to have Swift or Kotlin, LLM evaluations, Health Kit or wearables, messaging APIs, early-stage startup experience What we offer
+• Competitive compensation plus equity
+• Full-time, fully remote How we hire Intro call, a deep dive into your past work, a paid trial or pairing day, a conversation with the founders, then an offer. How to apply Use Easy Apply, or email artur. smolin@getlucie. ai. Either way, send us your CV and a short cover letter. On Easy Apply, put the letter on the first page of your CV file. In the letter, tell us: 1. What you've built and are proud of, with links to the app, repository or demo 2. The hardest technical problem you've solved and what you learned from it 3. Why you want to build Lucie 4. Your salary expectations and earliest start date Applications without a cover letter won't be considered. Important notice for candidates Job scams are on the rise, so please keep this in mind when you apply:
+• Apply only through this Linked In post, our careers page (rhise. ai/careers) or by email to artur. smolin@getlucie. ai
+• Check the sender of every email. We only write from @getlucie. ai addresses: Lucie is our product, RHISE AI is the company behind it
+• We'll never ask you to pay for anything during hiring If something looks suspicious, write to contact@getlucie. ai.",artur.smolin@getlucie.ai,https://www.linkedin.com/company/getlucie,Lucie,https://media.licdn.com/dms/image/v2/D4E0BAQE0Cksom7VaOA/company-logo_200_200/B4EZ3.dVyjIMAM-/0/1778090598138/getlucie_logo?e=2147483647&v=beta&t=ogiAy10wrfpHzMBact7lqOqiB3h6sSBFwxnDQQfI89I,Software Development,,Privately Held,https://getlucie.ai/aliglb,,"Lucie is the private AI made for living. It learns how you live, plans around your energy and handles the small stuff before it piles up, then helps you make real progress on the goals you care about, so your time goes to what matters. No ads, and your data stays yours.
+
+🔗 Get Lucie: https://getlucie.ai/aliglb",https://pt.linkedin.com/jobs/view/senior-software-engineer-at-lucie-4500705251,2027-03-22,"€ 108.000,00
+ -
+ € 145.000,00"
