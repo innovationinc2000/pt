@@ -1,4 +1,13 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Residential Sales Consultant - Porto,Full-time,,,"Porto, Porto, Portugal",Real Estate,2026-12-17,2027-03-22,"Savills Porto | Join the Best. Maximize Your Results. Savills Portugal, a global leader in the luxury real estate market, is strengthening its Residential Sales team in Porto. We are looking for ambitious, results-driven professionals with a genuine passion for generating business, winning clients, and closing deals. This opportunity is for commercial profiles with a “hunter” mindset, who value autonomy, high-profile clients, and performance-based compensation. Your Mission Source premium residential properties; Develop and convert a portfolio of buyers and sellers; Lead negotiations and close high-value transactions; Exceed sales targets and deliver consistent results. What We’re Looking For Proven experience (min. 2 years) in real estate or high-performance sales roles; Strong negotiation and closing skills; Entrepreneurial mindset, resilience, and ambition; Fluency in Portuguese and English. What We Offer Unlimited earning potential; The opportunity to represent one of the most prestigious brands in global real estate; Premium office location in Porto; Continuous training, best-in-class tools, and dedicated commercial support; A strong platform to build a successful career in the luxury segment. Do you have what it takes to perform at the highest level? To apply for this position, please send your CV and covering letter to Joana Malheiro (career@savills. pt). Please note that we will use your personal details to respond to your application. For more details, please see our Privacy Policy.",http://www.savills.com/why-savills/careers.aspx,https://uk.linkedin.com/company/savills,Savills,http://www.savills.com/_images/savills-square.svg,Real Estate,2001,Public Company,http://www.savills.com,London,"Savills is a global real estate advisor helping people thrive through places and spaces.
+
+With over 42,000 professionals in more than 700 offices across the Americas, Europe, Asia Pacific, Africa and the Middle East, we combine local knowledge with global insight to deliver tailored solutions that drive real impact.
+
+Headquartered in London and listed on the FTSE 250 (LON: SVS), we work with corporate, institutional and private clients to unlock the full potential of residential and commercial property. 
+
+Whether you're a corporate looking to expand, an investor seeking to sustainably optimise your portfolio or a family trying to find a new home, we bring a truly personal approach to every project, delivering best-in-class insights and advice to help you make better property decisions.",https://pt.linkedin.com/jobs/view/residential-sales-consultant-porto-at-savills-4444432036,2027-03-22,"€ 5.000,00
+ -
+ € 15.000,00"
 Product Manager - Fraud and Platform Security,Full-time,Professional Certification,,Portugal,Financial Services,2026-10-19,2027-03-22,"About The Company Calamatta Cuschieri Moneybase plcis a privately held Fintech Group that operates in Investment Services, Fund Administration, Online Investing, and Payments. With roots dating back to 1971, the Group today is evolving at a fast pace whilst keeping the same core principles, that of providing clients the best service using the latest technology and the top professionals in their field, whilst ensuring the strong governance and ethics. We are committed to attracting and selecting the very best people to join our team and to creating a workplace that promotes individual career growth; we value our people and their well-being. The group employs over 210 people from over 27 countries around the world with Assets Under Management and Administration of over 3 billion. Role Overview Clients use the Moneybase app and web platform to pay, invest and hold crypto, and they expect every action to be fast. That speed also makes us a target for fraudsters and attackers. We are looking for a Product Owner to lead fraud prevention and platform security across Moneybase, protecting our clients, their money and the platform itself. We believe good fraud prevention is invisible to genuine clients and costly for everyone else. You will design the controls that stop account takeover, scams and payment fraud, and judge them by losses prevented, false positives avoided and friction removed. You will own the roadmap across identity, authentication, in app protection and fraud detection. You will be supported by a Technical Project Manager (TPM) who reports to you. The TPM runs sprint planning, ceremonies and day to day delivery, so your time goes on threats, design and results. You will work closely with Engineering, Information Security and the Fraud team. Key Responsibilities Direction and roadmap Own the vision, strategy and roadmap for fraud prevention and platform security across the Moneybase app and web platform Turn emerging threats, loss data and feedback from the Fraud team into a prioritised backlog with measurable outcomes Define how every control is measured, balancing fraud losses, false positives and the friction each check adds Report losses, detection and control results to leadership in plain language Track how other fintechs, brokers and digital banks tackle fraud and attacks, and bring what works into our roadmap Platform and account security Shape the design of authentication and platform security features with Engineering and Information Security Own the client authentication and account recovery journeys across app and web Work with Information Security to keep product controls ahead of new attack methods Own the in app Security Centre, where clients manage their own security settings Advise other product teams on fraud and attack risk in new products, features and markets, so controls are designed in from the start Fraud detection and rules Work with the Fraud team to design, test and tune fraud rules and risk scoring Own integrations with third party fraud and identity platforms, from scoping through to live use and tuning Improve detection over time using rules, machine learning and confirmed cases Give the Fraud team the tools and data they need to investigate and act quickly Support the AML team on product changes in their area Protecting clients from scams Design in app warnings and confirmation steps that help clients spot a scam before they lose money Work with Customer Care on the journeys for reporting fraud, recovering a compromised account and disputing a transaction Turn lessons from fraud cases into product changes that protect clients Delivery and team leadership Work with your TPM, who runs sprint planning, ceremonies, dependencies and release coordination, so you can focus on the roadmap and outcomes Coach the TPM and agree clear delivery goals together Own backlog priorities and acceptance criteria, and sign off work before release Work with engineers across our domain teams (front end, back end, i OS and Android) to plan and ship fraud and security work Hold the domain to outcomes, not activity, and review results honestly after each release Experience And Qualifications You will bring hands on product experience in fraud prevention or platform security at a payments company, broker, digital bank or fintech. You are as comfortable discussing app security with an i OS engineer as you are reviewing fraud results with the Fraud team. This is a fraud and platform security role, and a background mainly in AML or compliance will not be the right fit. 7 plus years in product management or product ownership, including 3 plus years owning fraud prevention, account security or identity products A track record of shipping fraud or security capabilities with measurable results, such as lower fraud losses, fewer account takeovers or fewer false positives Deep knowledge of fraud typologies and attack vectors, including account takeover, credential stuffing, phishing, social engineering, authorised push payment scams, SIM swap, malware and mule accounts Working knowledge of modern identity and authentication, including OAuth, Open ID Connect, passkeys and step up authentication Understanding of mobile and web app protection, including app attestation, device intelligence and bot defence Experience integrating and tuning third party fraud and device intelligence platforms, and working with real time event data Experience building rules based and machine learning detection with a fraud team Strong backlog craft in Scrum or Kanban, using Jira or similar Highly desirable Experience in payments, investing or crypto, including card and crypto fraud Certified Scrum Product Owner (CSPO) or equivalent A fraud or security certification such as CFE or CISSPSkills And Competencies You look at every client journey the way a fraudster would, find the weak points first and close them without adding friction for genuine clients. Sound judgement on the trade off between fraud risk and client experience, backed by data Strong analytical skills, comfortable digging into fraud patterns yourself in SQLClear communication of technical threats and controls to engineers, the Fraud team, leadership and clients A calm, structured approach when an attack is live, helping the team decide what to fix first A coaching style that gets the best from your TPM and the engineers around you Curiosity about new attack methods and the defences that beat them Integrity and accountability, owning mistakes and following through on commitments What We Offer As a HR certified employer, we invest seriously in our people through clear career paths, strong benefits, and an environment built for high ownership and high performance. We are offering a competitive package designed to support your health, personal development, and performance, alongside the opportunity to lead fraud prevention and platform security for a growing payments, investing and crypto platform. Comprehensive health insurance and fitness allowances Study leave Fully funded sponsorship schemes for further studies and professional development Clear opportunities for career growth and progression Variable performance bonus linked to KPIs Mental health support package All applications will be treated with strictest confidentiality. By submitting this application, I confirm that all the information given by me in this application for employment and any additional documents attached hereto are true to the best of my knowledge and that I have not wilfully suppressed any material fact. I confirm I have disclosed if applicable any previous employment with Calamatta Cuschieri Moneybase Plc. I accept that if any of the information given by me in this application is in any way false or incorrect, my application may be rejected, any offer of employment may be withdrawn or my employment with Calamatta Cuschieri Moneybase Plc may be terminated summarily or I may be dismissed. By submitting this application, I agree that my personal data will be processed in accordance with Calamatta Cuschieri Moneybase Plc's Candidate Privacy Notice.",https://www.moneybase.com,https://mt.linkedin.com/company/calamattacuschieri-moneybase,Calamatta Cuschieri,https://media.licdn.com/dms/image/v2/D4D0BAQFYlfWn2_Do8g/company-logo_200_200/B4DZ4GvSxMJYAE-/0/1778229521699/calamattacuschieri_logo?e=2147483647&v=beta&t=dkbwEiYkW1KTbv65o1KztV8Hi847ernXsWsgo0JvlX0,Financial Services,1971,Privately Held,https://www.moneybase.com,Birkirkara,"Calamatta Cuschieri Moneybase is one of Malta’s largest financial services firms that pioneered the local industry as early as 1971. 
 
 With a philosophy to consistently service clients in an honest and personalised manner,the company has moved from strength to strength gaining an excellent reputation along the way.",https://pt.linkedin.com/jobs/view/product-manager-fraud-and-platform-security-at-calamatta-cuschieri-4501679509,2027-03-22,"US$ 70.000,00
@@ -6863,111 +6872,3 @@ At SGS, we are dedicated to fostering an open, friendly, and supportive culture 
 Please share your CV in English. The role is fully remote. People from other countries can apply as well.",https://jobs.smartrecruiters.com/SGS/744000166449369-global-partner-channel-sales-manager-sgs-foodnexus?oga=true,,SGS,,Food And Beverages,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.
 At SGS, we have an open corporate and international culture. We offer a dynamic work environment in a leading global company. Our high professional standards and our sustainability approach guarantee you a future-oriented work environment. We invest in our employees for the long term and are committed to supporting your development within the company. Our business principles include: Integrity, Health, Safety & Environment, Quality & Professionalism, Respect, Sustainability, and Leadership.
 Please share your CV in English.",https://jobs.smartrecruiters.com/SGS/744000166449369-global-partner-channel-sales-manager-sgs-foodnexus,,
-Global Strategic Sales Manager - SGS FoodNexus,Full-time,"Minimum Requirements:
-Education or equivalent professional knowledge:
-University degree at Bachelor’s level or higher in Business Administration, Management, Marketing, Economics, Sales or a related field, or equivalent professional knowledge and experience.
-Relevant experience:
-Typically 8–12+ years in strategic enterprise selling, consultative solution sales, senior BD or pilot / proof-of-value conversion.
-Demonstrated success winning complex enterprise customers and delivering material new ARR.
-Proven ability to coordinate and influence senior sellers in complex matrix environments.
-Experience managing multi-stakeholder enterprise sales cycles, pilots, proofs of value or similar pre-contract engagements.
-Experience working across international markets and distributed commercial teams.
-Professional or technical qualifications:
-No specific professional certification is required.
-Languages:
-English — professional working proficiency,
-written and spoken.
-Technical and systems knowledge:
-Strong understanding of enterprise B2B sales, sales management, CRM, pipeline management, opportunity qualification, forecasting and structured sales methodologies.
-Practical understanding of recurring-revenue economics and ability to learn digital solutions.
-Ability to translate technical capabilities into business outcomes, commercial value and executive-level customer narratives.
-Experience selling to food-industry customers is strongly preferred, including food safety, quality, regulatory or TIC services. SaaS experience is desirable, not mandatory.
-Interpersonal skills:
-Strong commercial leadership and ownership.
-Strong coaching, customer-facing execution and opportunity coordination capability.
-Confident executive communication and customer engagement.
-Strong influencing skills across matrix organizations where formal authority may be limited.
-High level of structure, persistence, accountability and follow-through.
-Comfortable challenging weak opportunity logic and making clear prioritization decisions.
-Leadership competencies:
-Owns Outcomes and Acts Independently
-Influences Internally & Externally
-Collaborates Effectively
-Embraces Change
-Delivers Superior Results
-Location and travel:
-Travel:
-Approximately 20–30% for strategic customer meetings, industry events and SGS commercial activities.
-Location:
-Remote, preferably Southern, Central or Eastern Europe; open to other European locations. Global scope with flexible customer-time-zone overlap.",Mid-Senior Level,"Lisboa, Lisboa, Portugal",Sales,2026-12-10,,"Role purpose:
-Own the hands-on progression and conversion of global strategic opportunities and paid pilots into annual subscriptions. Focus on food manufacturers typically above $2bn annual revenue, major retailers and restaurant / food-service groups. Personally deliver business-value deep dives, manage pilot success and engage decision makers. Coordinate FoodNexus and BA / H&N strategic sellers through matrix relationships, reducing routine dependence on the CEO, CTO and Revenue Operations.
-Key Accountabilities:
-1. Own strategic opportunity progression and the signed new strategic ARR outcome.
-2. Personally deliver value-oriented demonstrations and solution deep dives.
-3. Own the strategic pilot portfolio: agree success criteria, stakeholders, milestones and closing plans.
-4. Coordinate onboarding, training, adoption and customer engagement; demonstrate value and ROI.
-5. Engage decision makers, escalate conversion risks and drive annual-subscription proposals and signatures with the accountable seller.
-6. Support and coordinate NAM and BA / H&N strategic sellers in customer calls, qualification and opportunity progression.
-7. Maintain CRM ownership, forecast quality and conversion plans; coordinate specialist support where needed.
-8. Hand over signed annual customers to Account Management with clear commitments and expansion context.
-Relevant KPIs:
-Purpose:
-Primary KPIs for performance evaluation, quarterly / annual scorecards and incentive design. Numeric targets, thresholds, weights and bonus formulas are set separately; scope is not a guaranteed quota or bonus.
-1. Signed / booked new strategic ARR:
-Annual recurring value of signed new strategic subscriptions, including converted pilots.
-2. Strategic pilot-to-ARR conversion rate:
-Share of eligible pilots converting into signed annual subscriptions within the agreed measurement window.
-3. Total signed / booked strategic new business:
-Distinct signed paid-pilot value plus new annual subscription ARR; includes KPI 1, not additive to it.
-Secondary monitored metrics:
-Recognized strategic revenue, new logos, cycle time, qualified pipeline, forecast reliability and conversion-plan execution.
-
-Minimum Requirements:
-Education or equivalent professional knowledge:
-University degree at Bachelor’s level or higher in Business Administration, Management, Marketing, Economics, Sales or a related field, or equivalent professional knowledge and experience.
-Relevant experience:
-Typically 8–12+ years in strategic enterprise selling, consultative solution sales, senior BD or pilot / proof-of-value conversion.
-Demonstrated success winning complex enterprise customers and delivering material new ARR.
-Proven ability to coordinate and influence senior sellers in complex matrix environments.
-Experience managing multi-stakeholder enterprise sales cycles, pilots, proofs of value or similar pre-contract engagements.
-Experience working across international markets and distributed commercial teams.
-Professional or technical qualifications:
-No specific professional certification is required.
-Languages:
-English — professional working proficiency,
-written and spoken.
-Technical and systems knowledge:
-Strong understanding of enterprise B2B sales, sales management, CRM, pipeline management, opportunity qualification, forecasting and structured sales methodologies.
-Practical understanding of recurring-revenue economics and ability to learn digital solutions.
-Ability to translate technical capabilities into business outcomes, commercial value and executive-level customer narratives.
-Experience selling to food-industry customers is strongly preferred, including food safety, quality, regulatory or TIC services. SaaS experience is desirable, not mandatory.
-Interpersonal skills:
-Strong commercial leadership and ownership.
-Strong coaching, customer-facing execution and opportunity coordination capability.
-Confident executive communication and customer engagement.
-Strong influencing skills across matrix organizations where formal authority may be limited.
-High level of structure, persistence, accountability and follow-through.
-Comfortable challenging weak opportunity logic and making clear prioritization decisions.
-Leadership competencies:
-Owns Outcomes and Acts Independently
-Influences Internally & Externally
-Collaborates Effectively
-Embraces Change
-Delivers Superior Results
-Location and travel:
-Travel:
-Approximately 20–30% for strategic customer meetings, industry events and SGS commercial activities.
-Location:
-Remote, preferably Southern, Central or Eastern Europe; open to other European locations. Global scope with flexible customer-time-zone overlap.
-
-Why SGS?
-Join a globally recognized and stable company, a leader in the Testing, Inspection, and Certification (TIC) industry.
-Enjoy a flexible schedule and work model.
-Access SGS University and Campus for continuous learning options.
-Thrive in a multinational environment, collaborating with colleagues from multiple continents.
-Benefit from our comprehensive benefits platform.
-Join Us:
-At SGS, we are dedicated to fostering an open, friendly, and supportive culture that thrives on teamwork. We value diversity and provide endless opportunities to learn, grow your expertise, and fulfill your potential.
-Please share your CV in English. The role is fully remote. People from other countries can apply as well.",https://jobs.smartrecruiters.com/SGS/744000166450919-global-strategic-sales-manager-sgs-foodnexus?oga=true,,SGS,,Food And Beverages,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.
-At SGS, we have an open corporate and international culture. We offer a dynamic work environment in a leading global company. Our high professional standards and our sustainability approach guarantee you a future-oriented work environment. We invest in our employees for the long term and are committed to supporting your development within the company. Our business principles include: Integrity, Health, Safety & Environment, Quality & Professionalism, Respect, Sustainability, and Leadership.
-Please share your CV in English.",https://jobs.smartrecruiters.com/SGS/744000166450919-global-strategic-sales-manager-sgs-foodnexus,,
