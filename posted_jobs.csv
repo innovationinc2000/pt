@@ -1,4 +1,86 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Microsoft BT Cockpit Application Developer (f/m/div.),Full-time,"What distinguishes you:
+Education:
+Degree in Computer Science, Information Systems, or a comparable qualification—or equivalent practical experience in software development.
+Experience:
+Professional experience developing or maintaining business applications, ideally with
+Microsoft Power Platform / Dataverse
+or a comparable enterprise platform.
+Know how:
+Strong development skills in
+at least one
+of the following areas:
+C/.NET
+(APIs/backend),
+TypeScript/JavaScript
+(React/Fluent UI/PCF), or
+Power Apps & Power Automate
+.
+Familiarity with REST APIs, authentication, Git, and CI/CD workflows.
+Nice to have (not a must):
+Azure (Functions, Key Vault, Application Insights), SharePoint Online/PnP, Terraform, or SAP integrations.
+Languages:
+Strong English skills (written and spoken) for effective collaboration in an international environment.
+Working Style and Methods:
+Practical, structured approach to diagnosing complex technical and integration issues, with a focus on clean, maintainable solutions.
+Personality:
+Collaborative team player with clear communication skills, curiosity to learn new technologies across the stack, and a proactive mindset.",Associate,"Ovar, , Portugal",Engineering,2026-12-23,,"Your contribution to something big:
+We are looking for a developer to help evolve and support a business application built on Microsoft Dataverse and Power Platform. The role combines software development, application operation, and technical support.
+You will work with product owners and colleagues to deliver reliable features and integrations.
+Our solution includes Dataverse, model-driven and Canvas Apps, C/.NET backend components, PCF controls, Power Automate, Azure Functions, SharePoint, and external system integrations.
+Your responsibilities:
+Develop and maintain Dataverse solutions, workflows, Custom APIs, plug-ins, and user interface components.
+Build integrations with APIs and external business systems.
+Operate BT Cockpit across development, test, and production environments.
+Monitor application health, integrations, background processing, and failures.
+Resolve 2nd-level incidents and investigate 3rd-level technical incidents and defects.
+Diagnose issues across Dataverse, Power Platform, Azure, SharePoint, permissions, and data flows.
+Support releases, configuration changes, deployments, and post-release checks.
+Perform root-cause analysis and contribute to fixes and operational improvements.
+Maintain operational documentation, known errors, and support procedures
+
+What distinguishes you:
+Education:
+Degree in Computer Science, Information Systems, or a comparable qualification—or equivalent practical experience in software development.
+Experience:
+Professional experience developing or maintaining business applications, ideally with
+Microsoft Power Platform / Dataverse
+or a comparable enterprise platform.
+Know how:
+Strong development skills in
+at least one
+of the following areas:
+C/.NET
+(APIs/backend),
+TypeScript/JavaScript
+(React/Fluent UI/PCF), or
+Power Apps & Power Automate
+.
+Familiarity with REST APIs, authentication, Git, and CI/CD workflows.
+Nice to have (not a must):
+Azure (Functions, Key Vault, Application Insights), SharePoint Online/PnP, Terraform, or SAP integrations.
+Languages:
+Strong English skills (written and spoken) for effective collaboration in an international environment.
+Working Style and Methods:
+Practical, structured approach to diagnosing complex technical and integration issues, with a focus on clean, maintainable solutions.
+Personality:
+Collaborative team player with clear communication skills, curiosity to learn new technologies across the stack, and a proactive mindset.
+
+Work LikeABosch includes:
+⚖️ Flexible work conditions
+🔀 Hybrid work system
+🌐 Exchange with colleagues around the world
+🧑‍⚕️ Health insurance and medical office on site (nutrition, psychology, physiotherapy and general clinic)
+📚 Training opportunities (i.e., technical training, foreign languages training) & certifications
+📈 Opportunities for career progression and continuous professional development
+💲 Access to great discounts in partnerships and Bosch products
+🏋️ Sports and health related activities (gym)
+🅿️ Free parking lot
+🍽️ Canteen
+Success stories don´t just happen. They are made...
+Make it happen! We are looking forward to your application!",https://jobs.smartrecruiters.com/BoschGroup/744000168796569-microsoft-bt-cockpit-application-developer-f-m-div-?oga=true,,Bosch Group,,Mechanical Or Industrial Engineering,,,,,"The Bosch group has more than 400 000 employees around the world, present in 60 countries, and we are proud to impact people’s lives and to work towards a more sustainable future.
+In Ovar, our main mission is to guarantee everyone's safety by being ready to act in the event of danger. Our company, with about 200 associates, develops, creates and produces inspiring solutions for a safe and enjoyable life. This success is due to the highly qualified people with a high level of knowledge and their dedication that makes and contributes for the unique environment we have in Bosch: The feeling of a Family.
+At Bosch, we shape the future by inventing high-quality technologies and services that spark enthusiasm and enrich people’s lives. Our promise to our associates is rock-solid: we grow together, we enjoy our work, and we inspire each other. Join in and feel the difference in mindsets, cultures, generations, identities and perspectives. Everyone should bring their authenticity and work together respectfully. Bosch is an employer that values diversity and equal opportunities. We welcome applications from people with disabilities and we can provide reasonable accommodations during the recruitment process and in the performance of professional activity. By including everyone and ensuring equal opportunities we unleash our full potential.",https://jobs.smartrecruiters.com/BoschGroup/744000168796569-microsoft-bt-cockpit-application-developer-f-m-div-,,
 R&D Technical Program Manager,Full-time,Master's Degree,,"Lisboa, Portugal",Defense and Space Manufacturing,2026-11-14,2027-03-24,"UFORCE exists to make aggression unaffordable. Founded in Ukraine and headquartered in London, UFORCE is a defence-technology company with operations across Europe, the United States and Asia. UFORCE builds uncrewed vessels, ground robotics and aircraft, autonomy software, and the command-and-control layer that operates them together. Each platform is deployable on its own, and stronger as part of the system. Its product lines include the MAGURA family of uncrewed surface vessels, the NEMESIS family of strike platforms, the LIUT family of ground robotic platforms, and counter-UAS systems. About The Role We are hiring a Technical Program Manager to coordinate our approved R&D programmes in Portugal and connect them with engineering teams in other locations. You will give the business a reliable view of scope, schedule, cost, and dependencies, so that technical teams get timely decisions and move their work from prototype through to production handoff. You will manage programmes through coordination and influence. Technical decisions, resourcing, and funding approval stay with the relevant owners, and you will make sure those decisions are made on time with the right information in front of the people who make them. You will work with engineering leads, budget owners, Finance, sponsors, and distributed teams across sites, and you will need to be comfortable working with people who do not report to you. What You Will Do Maintain the register of approved R&D activities, and connect individual workstream plans into a shared roadmap with accountable owners and clear milestones. Maintain approved schedule and cost baselines, financial commitments, actual spend, and forecasts through to completion, and explain variances to budget owners and sponsors. Identify critical dependencies, risks, and resource conflicts, develop options for dealing with them, and escalate decisions in time to matter. Run regular execution reviews across sites, record decisions, deadlines, and owners, and follow commitments through to completion. Manage programme changes: assess the schedule, resource, and cost impact, develop options, and secure the right approval before the plan is updated or rebaselined. Work with Finance and budget owners to agree data sources, reporting frequency, and rules for budget reporting. Help workstream owners maintain their own plans, and make sure changes follow the agreed approval process. Keep reporting reliable by separating facts, forecasts, and assumptions, checking sources, and tracking decisions through to execution. Capture lessons from completed work and apply them to later programmes. Give leadership a sustainable portfolio view they can use to decide priorities, dependencies, and recovery actions. What We're Looking For Experience building and maintaining an integrated plan across several technical workstreams, identifying the critical path and managing baseline changes. You can describe your own contribution to programmes you delivered. Experience with budgets, commitments, actuals, and estimates to complete, including identifying a variance and getting a decision from the budget owner. Experience coordinating a physical product or complex engineering system from requirements through prototype and testing to handoff. A track record of aligning distributed teams without direct authority and resolving schedule and ownership conflicts. Sound risk and change management, including assessing impacts, developing options, and securing approval before updating the plan. Disciplined, reliable reporting: you check sources, raise problems early, and follow decisions through. Clear communication with engineers, finance colleagues, and senior stakeholders. Experience in maritime systems, robotics, aerospace, defence, or complex manufacturing. Experience with prototype-to-production transfer. Portfolio and resource planning experience. Experience working with international teams. The nature of combat has changed. Tomorrow’s battlefield success depends on autonomy, speed, and adaptability. And UFORCE is ready. Are You?",usinquiries@uforce.com,https://uk.linkedin.com/company/uforce-global,UFORCE,https://cdn.prod.website-files.com/69844f2062f5867ca9e6b409/6a2686c7acc91890e358a5b9_Open%20Graph%20image.png,Defense and Space Manufacturing,,Public Company,https://www.uforce.com,London,"UFORCE builds the world's most battle-proven autonomous weapons systems. Over 300,000 real combat missions. Sea, air, land, and intercept. Iterated under fire in Ukraine and now scaling globally for allied militaries.
 
 We started with operators who built and deployed these systems in active combat — then added Silicon Valley-grade engineering and a go-to-market model that treats defence like enterprise tech: ship fast, listen to the customer, iterate in 48 hours, and price at a fraction of anything legacy primes can offer.
@@ -4872,14 +4954,3 @@ Trusted by over 200 millions of users worldwide, the Binance platform is dedicat
 Posts are not directed towards UK users.",https://pt.linkedin.com/jobs/view/senior-privacy-counsel-at-binance-4504013996,2027-03-22,"€ 42.000,00
  -
  € 53.000,00"
-Project Manager,Full-time,Master's Degree,,"Lisboa, Lisboa, Portugal",Marketing & Communications,2026-12-02,2027-03-22,"Descrição da Empresa Acompanhamos o Futuro das Telecomunicações. Abraçamos novos Desafios Tecnológicos. Disponibilizamos Soluções Integradas. Dedicamo-nos e empenhamo-nos em todos os projetos e desafios que nos colocam. Somos únicos! Porque o nosso nível de profissionalismo e irreverencia é o nosso ADN só podemos contar com os melhores profissionais! Descrição da Função WONDERCOM | Creating the future together Há mais de 25 anos a acompanhar o Futuro das Tecnologias nos setores de Telecomunicações e Energia. Vem criar o futuro connosco! Procuramos um/a Project Manager para integrar a equipa de um importante cliente da área das Telecomunicações, em Lisboa ou Porto que consiga garantir o planeamento, acompanhamento e execução de projetos, assegurando o cumprimento de prazos, qualidade e alinhamento com os objetivos definidos, em articulação com diferentes equipas e stakeholders. Responsabilidades Planeamento & Organização Apoiar no planeamento e estruturação de projetos Definir timelines, prioridades e acompanhar o progresso das atividades Garantir o cumprimento de prazos e objetivos definidos Gestão de Projeto Acompanhar a execução dos projetos, identificando riscos e desvios Monitorizar indicadores de desempenho e evolução dos projetos Comunicação & Stakeholders Assegurar a comunicação entre equipas internas e stakeholders Preparar e apresentar pontos de situação e reports Garantir alinhamento contínuo entre as diferentes partes envolvidas Melhoria Contínua Identificar oportunidades de melhoria nos processos Contribuir para a otimização de metodologias e formas de trabalho Perfil Licenciatura em Gestão, Gestão de Projetos ou área similar Experiência mínima de 3 anos em funções de gestão ou acompanhamento de projetos Competências de planeamento e organização Boa capacidade de comunicação e relacionamento interpessoal Elevado sentido de responsabilidade e compromisso Perfil dinâmico, proativo e orientado a resultados Capacidade de adaptação e trabalho em equipa Formação ou cursos relevantes para a função (ex.: certificações ou cursos online)Horário: Segunda a Sexta-feira, das 9 h às 18 h Regime: Híbrido (2 dias presenciais)Local: Parque das Nações (Lisboa) ou LACS Porto Oferta Integração num projeto sólido na área das Telecomunicações Regime de trabalho híbrido Acesso a plataformas de formação (ex.: Udemy)Acompanhamento contínuo e desenvolvimento de carreira Wonder 4 You – Programa de benefícios exclusivos para colaboradores do Grupo Wondercom Localização Campus do Lumiar – Edifício K 1 Estrada do Paço do Lumiar, Lisboa, Lisboa, pt, 1649-038.",http://www.wondercom.pt,https://pt.linkedin.com/company/wondercom,Wondercom,https://media.licdn.com/dms/image/v2/C4E0BAQGEuymb2z8YmQ/company-logo_200_200/company-logo_200_200/0/1630640382768/wondercom_logo?e=2147483647&v=beta&t=ACakMjYX69UGC5hTqkPkFYwsiNEwRVEEZiKurYsc2Yc,,,,http://www.wondercom.pt,,"A Wondercom, presente no mercado desde 1999, é uma referência nacional no que toca a Field Service. Com centros operacionais por todo o continente e ilhas, temos a capacidade de responder a mais de 260 mil pedidos de intervenção por ano, em regime de 24 horas por dia e 365 dias por ano.
-
-Além da abrangência geográfica, o que também nos define é a qualidade operacional dos serviços prestados e a eficácia da entrega pela qual somos reconhecidos, em cada um dos setores onde actuamos.
-
-Mas ainda somos muito mais que isso.
-
-A nossa oferta inclui design de soluções, implementação, suporte e manutenção, field service, monitorização e operação, outsourcing e consultoria e soluções ICT, em cada um dos setores onde atuamos: telecomunicações, energia e TI.
-
-Em mais de duas décadas, fomos capazes de reunir e manter uma equipa de profissionais experiente e habilitada a responder a todo o tipo de desafios dos nossos clientes. Orgulhamo-nos do nosso percurso neste mercado: somos conhecidos por arregaçar as mangas e nunca desistir de contornar os obstáculos, com competência, criatividade e rapidez, até à solução final.",https://pt.linkedin.com/jobs/view/project-manager-at-wondercom-4502928381,2027-03-22,"US$ 95.500,00
- -
- US$ 159.000,00"
