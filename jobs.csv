@@ -526,3 +526,25 @@ To find out more about Milestone, visit : www.mile.ie
 (disclaimer and legal information can be found at: www.pmgroup-global.com)",https://pt.linkedin.com/jobs/view/contracts-administrator-quantity-surveyor-%E2%80%93-electrical-at-pm-group-4480036505,2027-03-26,"€ 80.000,00
  -
  € 100.000,00"
+DevOps Engineer,Full-time,Bachelor's Degree,,"Lisboa, Portugal",Information Technology,2026-10-30,2027-03-26,"O que vais fazer: Conceber, versionar e manter módulos reutilizáveis em Terraform / Open Tofue automação com Ansibleem produção na AWS. Gerir o ciclo de vida de clusters Amazon EKS(add-ons, node groups) e serviços core AWS (EC 2, S 3, IAM). Planear e executar migrações e upgrades de infraestrutura em produção com análise de risco, backup, rollback/restore testado e validação posterior. Assegurar a estabilidade e resiliência de workloads Kubernetes(Helm, ingress controllers, probes, HPA, Pod Disruption Budgets), monitorização, alertas e estratégias de alta disponibilidade e recuperação. Construir e governar pipelines reutilizáveis em Git Lab CI/CD(merge requests, branch protection, controlos de aprovação) integrados com Hashi Corp Vault. Analisar e corrigir findings do Checkmarxem Ia C, aplicando boas práticas de IAM/RBAC, least privilege, TLSe segregação de funções. Tirar partido de Gen AIe ferramentas agentic (como Git Hub Copilote outros clientes baseados em LLM) para otimizar e automatizar o desenvolvimento de Ia C. O que procuramos: Experiência: pelo menos 5 anosem Dev Ops, SRE ou Platform Engineering, incluindo 3+ anoscom Ia C em produção na AWS. Ia C & Automação: experiência prática com Terraform / Open Tofu(módulos reutilizáveis/versionados, gestão de estado, upgrades do AWS provider), Ansible, Bashe administração Linux. Cloud & Kubernetes: experiência em produção com Amazon EKS, EC 2, S 3, IAM, Kubernetes (Helm, ingress, HPA, PDBs), backup/restore e observabilidade. CI/CD & Segurança: domínio de Git Lab CI/CD, Hashi Corp Vault, IAM/RBAC, TLS e remediação de vulnerabilidades Checkmarxem Ia C. Ferramentas & Perfil: familiaridade com Jira, Confluence e VSCode; autonomia técnica, rigor na revisão por pares e familiaridade com Gen AI / LLM coding tools. Idiomas: Português fluentee bons conhecimentos deinglês técnico(espanhol será valorizado). Requisitos preferenciais (Nice to have): Testes avançados de módulos Ia C, automação de migrações e migrações de OS de nodes Kubernetes / ingress controllers. Administração de serviços com estado e alta disponibilidade (Postgre SQLbackup/restore/failover ou Vault HA). Ferramentas de backup Kubernetes como Veleroe recuperação automatizada (self-healing). Definição de SLO/SLI, análise de custos e otimização de capacidade. Jenkins, configuration as code, integração de identidade empresarial e scripting em Pythonou Go. Familiaridade com workloads de Data Platforme certificações relevantes (Terraform, Vault, AWS, Kubernetes ou ITIL). Disponibilidade para janelas de manutenção previamente acordadas. Modelo de trabalho: Formato: Híbrido (2 dias por semana no escritório).",geral@planck.pt,https://pt.linkedin.com/company/plancktechnologies,Planck Technologies,https://planck.pt/wp-content/uploads/2024/04/WAplancklogo_noBG.png,Information Technology,,,https://www.planck.pt,1070-274 Lisbon - Portugal,"Shaping Futures, Creating Value
+
+Planck Technologies is a company of the Aurion Global group. 
+
+Our Mission Unveiled Our foundation is the well-being and prosperity of our Employees, clients and partners. We foster a nurturing environment that cultivates fulfilment, inclusiveness, and engagement, believing that their success is our success. 
+
+Our commitment:
+- Empowering our Employees in their performance and career trajectory.
+Delivering tailor-made Solutions that align perfectly with our Clients' goals.
+
+- Aiding our Clients and Partners in generating Value and boosting their organizational prowess.
+
+Planck is specialized in Software Development and offers an integrated service for extending your teams. 
+
+Whether you require Software Development, Infrastructure Management, Cybersecurity, or any other IT service, we have the necessary resources and specialists to address your specific needs. This access to a wide range of skills empowers us to provide comprehensive solutions under one roof.
+
+Drawing inspiration from the principles of quantum physics, we bring a fresh perspective to problem-solving. Our ability to think beyond traditional boundaries allows us to uncover innovative solutions that challenge the status quo and push the limits of what is possible in the IT landscape. 
+
+We are at the forefront of innovation, constantly exploring and harnessing the power of emerging technologies: This fosters strong partnerships built on trust, collaboration, and shared success.
+Phone: +351 212 698 440",https://pt.linkedin.com/jobs/view/devops-engineer-at-planck-technologies-4503819562,2027-03-26,"€ 1.750,00
+ -
+ € 3.500,00"
